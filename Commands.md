@@ -19,5 +19,4 @@
 * !hospital - Heals the viewer if they are damaged.
 
 **[Fun]**
-🪙12,500 
-* !glob - Glob someone for 1 minutes. (Times the user out for the time so they cannot chat)
+* !glob - 🪙12,500 - Glob someone for 1 minutes. (Times the user out for the time so they cannot chat)
