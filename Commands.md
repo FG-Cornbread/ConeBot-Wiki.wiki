@@ -13,6 +13,7 @@
 **[Dueling]**
 * !duel - Usage: !duel name amount
 * !acceptduel - Usage: !acceptduel name
+* !duelstats - Displays the executing user, or another users duel stats. [Usage: !duelstats OR !duelstats ConeBot]
 
 **[Health]**
 * !health - Displays the viewers health.
