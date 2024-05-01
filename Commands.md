@@ -19,4 +19,4 @@
 * !hospital - Heals the viewer if they are damaged.
 
 **[Fun]**
-* !glob - Glob someone for 1 minutes. (Times the user out for the time so they cannot chat) [ Costs 🪙12,500 ]
+* 🪙12,500 !glob - Glob someone for 1 minutes. (Times the user out for the time so they cannot chat)
